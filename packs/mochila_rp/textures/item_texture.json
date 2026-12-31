@@ -1,0 +1,33 @@
+{
+  "resource_pack_name": "mochila",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "moch_couro": {
+      "textures": "textures/items/moch_couro"
+    },
+    "moch_diamante": {
+      "textures": "textures/items/moch_diamante"
+    },
+    "moch_netherite": {
+      "textures": "textures/items/moch_netherite"
+    },
+    "moch_btn_iguais": {
+      "textures": "textures/items/moch_btn_iguais"
+    },
+    "moch_btn_tudo": {
+      "textures": "textures/items/moch_btn_tudo"
+    },
+    "moch_btn_organizar": {
+      "textures": "textures/items/moch_btn_organizar"
+    },
+    "moch_btn_pegar": {
+      "textures": "textures/items/moch_btn_pegar"
+    },
+    "moch_btn_soltar": {
+      "textures": "textures/items/moch_btn_soltar"
+    },
+    "moch_guia": {
+      "textures": "textures/items/moch_guia"
+    }
+  }
+}

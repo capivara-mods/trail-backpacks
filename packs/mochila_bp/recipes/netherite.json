@@ -1,0 +1,39 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "moch:netherite"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "LSL",
+      "LCL",
+      "LML"
+    ],
+    "key": {
+      "L": {
+        "item": "minecraft:leather"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "C": {
+        "item": "minecraft:chest"
+      },
+      "M": {
+        "item": "minecraft:netherite_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:leather"
+      }
+    ],
+    "result": {
+      "item": "moch:netherite",
+      "count": 1
+    }
+  }
+}

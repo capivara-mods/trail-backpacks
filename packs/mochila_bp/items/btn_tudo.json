@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "moch:btn_tudo",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:icon": "moch_btn_tudo",
+      "minecraft:display_name": {
+        "value": "moch.btn.tudo"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}
